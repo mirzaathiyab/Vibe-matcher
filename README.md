@@ -44,23 +44,7 @@ Embeddings	Sentence Transformers (all-MiniLM-L6-v2)
 Similarity Metric	Cosine Similarity (Scikit-learn)
 Data Handling	Pandas, NumPy
 Visualization	Matplotlib
-🚀 Setup & Usage Instructions
-
-Clone the Repository
-
-git clone https://github.com/<your-username>/vibe-matcher-nexora.git
-cd vibe-matcher-nexora
-
-
-Open in Jupyter or Google Colab
-
-If running locally:
-
-pip install -r requirements.txt
-jupyter notebook
-
-
-If using Colab:
+🚀 Setup & Usage Instruction
 Upload the notebook file (Vibe_Matcher_Nexora.ipynb) and run all cells.
 
 Install Dependencies
